@@ -2,94 +2,7 @@
 gestor de herramientas instalas de blackarch notas comandos frecuentes etc
 # 🧠 BlackArch Obsidian
 
-```markdown
-# 🧠 BlackArch Obsidian
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/yourusername/blackarch-obsidian/main/assets/banner.png" alt="BlackArch Obsidian Banner" width="800">
-</p>
-
-<p align="center">
-  <b>A terminal-first cybersecurity toolkit menu for Kitty + fzf</b><br>
-  Designed for <b>Hyprland</b> and <b>Caelestia Shell</b>
-</p>
-
-<p align="center">
-  <a href="#-features"><img src="https://img.shields.io/badge/Features-15+-blue?style=flat-square"></a>
-  <a href="#-installation"><img src="https://img.shields.io/badge/Install-1%20command-green?style=flat-square"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Bash-5.0%2B-4EAA25?style=flat-square&logo=gnubash"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white"></a>
-</p>
-
----
-
-## 📑 Table of Contents
-
-- [Features](#-features)
-- [Screenshots](#-screenshots)
-- [Installation](#-installation)
-- [Quick Start](#-quick-start)
-- [Controls](#-controls)
-- [Search Filters](#-search-filters)
-- [Profile System](#-profile-system)
-- [Saved Commands](#-saved-commands)
-- [Data Structure](#-data-structure)
-- [Customization](#-customization)
-- [Troubleshooting](#-troubleshooting)
-- [Contributing](#-contributing)
-- [License](#-license)
-
----
-
-## ✨ Features
-
-| Feature | Description |
-|---------|-------------|
-| 🔍 **Universal Detection** | Scans ALL pacman repositories (official, AUR, BlackArch, Chaotic-AUR) and filters only cybersecurity tools using 150+ keywords |
-| 🎭 **Multi-Profile System** | Isolated workspaces for CTF, Bug Bounty, Red Team, Blue Team, or custom profiles |
-| 📋 **Saved Commands** | Store frequently used commands per tool; select and execute any with an interactive picker |
-| 📖 **Cheatsheets** | Markdown cheatsheets per tool, rendered with colors in the preview panel |
-| 📝 **Personal Notes** | Keep context, targets, and tips per tool |
-| ⭐ **Favorites** | Mark tools as favorites; filter with `!fav` |
-| 📜 **History** | Tracks tool usage; filter recents with `^rec` |
-| 🎨 **Rich Preview** | Colored ANSI preview panel with binaries, version, size, description, saved commands, cheatsheets, and notes |
-| 🌐 **Category Filtering** | Filter by category with `@recon`, `@scanner`, `@webapp`, etc. |
-| 🪟 **Hyprland Native** | Floating windows with blur, animations, and rounded corners |
-| 🐱 **Kitty Optimized** | Custom config with Catppuccin Mocha theme and transparency |
-| 🚀 **Lightning Fast** | Database caches after first scan; subsequent opens are instant |
-| 🔧 **Modular Architecture** | Clean separation: core, categories, filters, preview, actions, UI |
-| 🎯 **Command Selector** | Interactive fzf picker to choose which saved command to run or copy |
-| 🔄 **Live Reload** | `Ctrl+R` reloads the list; `Ctrl+Y` toggles favorites without leaving the menu |
-
----
-
-## 📸 Screenshots
-
-<p align="center">
-  <img src="assets/preview.png" alt="Main Menu" width="700">
-  <br>
-  <i>Main menu with tool list, preview panel, and category filters</i>
-</p>
-
-<p align="center">
-  <img src="assets/command-selector.png" alt="Command Selector" width="600">
-  <br>
-  <i>Command selector showing saved commands for a tool</i>
-</p>
-
-> **Note:** Replace `assets/preview.png` and `assets/command-selector.png` with your own screenshots after installation.
-
----
-
-## 📦 Installation
-
-### Prerequisites
-
-```bash
-sudo pacman -S kitty fzf wl-clipboard
-# Optional: for desktop notifications
-sudo pacman -S libnotify
 ```
 
 ### Quick Install (Recommended)
@@ -639,29 +552,7 @@ blackarch-obsidian --profile ctf
 
 ---
 
-## 🤝 Contributing
-
-We welcome contributions! Here's how to get started:
-
-1. **Fork** the repository
-2. **Clone** your fork: `git clone https://github.com/YOUR_USERNAME/blackarch-obsidian.git`
-3. **Create a branch**: `git checkout -b feature/amazing-feature`
-4. **Make your changes**
-5. **Test**: `make test`
-6. **Commit**: `git commit -m 'Add amazing feature'`
-7. **Push**: `git push origin feature/amazing-feature`
-8. **Open a Pull Request**
-
-### Areas for Contribution
-
-- [ ] Add more security tool keywords
-- [ ] Add new built-in profile templates
-- [ ] Improve category inference accuracy
-- [ ] Add export to PDF functionality for cheatsheets
-- [ ] Add tmux integration for persistent sessions
-- [ ] Add Git sync for cloud backup of profiles
-- [ ] Improve preview rendering for more Markdown elements
-- [ ] Add support for other terminals (alacritty, wezterm)
+pport for other terminals (alacritty, wezterm)
 
 ---
 
@@ -675,16 +566,6 @@ We welcome contributions! Here's how to get started:
 - **[BlackArch](https://blackarch.org/)** — The penetration testing distribution
 
 ---
-
-## 📜 License
-
-[MIT](LICENSE) © 2024 BlackArch Obsidian Contributors
-
----
-
-<p align="center">
-  Made with ❤️ for the cybersecurity community
-</p>
 ```
 ---
 
