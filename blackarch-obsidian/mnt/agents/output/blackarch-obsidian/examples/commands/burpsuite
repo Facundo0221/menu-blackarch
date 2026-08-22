@@ -1,0 +1,4 @@
+# Comandos guardados para burpsuite
+
+burpsuite
+burpsuite --config-file=project.json

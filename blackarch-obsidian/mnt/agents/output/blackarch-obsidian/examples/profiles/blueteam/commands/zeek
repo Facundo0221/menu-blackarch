@@ -1,0 +1,8 @@
+# Blue Team Profile — Comandos guardados
+# Detection, analysis, hardening
+
+zeek -C -r capture.pcap
+suricata -c /etc/suricata/suricata.yaml -r capture.pcap
+yara -r rules/ suspicious/
+auditctl -w /etc/passwd -p wa -k identity_changes
+sysdig -c spy_users

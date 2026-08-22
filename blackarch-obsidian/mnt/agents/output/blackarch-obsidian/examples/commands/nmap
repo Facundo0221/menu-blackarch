@@ -1,0 +1,12 @@
+# Comandos guardados para nmap
+# Uno por línea. El primero se copia al clipboard con Ctrl+C
+# Comentarios con # se ignoran
+
+nmap -sV -O -A target
+nmap -p- --open -sS -T4 target
+nmap -sC -sV -oN scan.nmap target
+nmap --script vuln target
+nmap -sn 192.168.1.0/24
+nmap -sU -p 53,67,68,161 target
+nmap --script smb-enum-shares target
+nmap --script http-enum target

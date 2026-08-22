@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+# ╔══════════════════════════════════════════════════════════════════════╗
+# ║  BlackArch Obsidian                                                ║
+# ║  A terminal-first cybersecurity toolkit menu for Kitty + fzf       ║
+# ║  https://github.com/yourusername/blackarch-obsidian              ║
+# ╚══════════════════════════════════════════════════════════════════════╝
+
+set -euo pipefail
+
+# ─── RESOLVE SCRIPT PATH (handles symlinks) ───
+SCRIPT_SOURCE="$(readlink -f "${BASH_SOURCE[0]}")"
+SCRIPT_DIR="$(cd "$(dirname "$SCRIPT_SOURCE")" && pwd)"
+PROJECT_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+
+# ─── LOAD LIBRARIES ───
+source "$PROJECT_ROOT/lib/core.sh"
+source "$PROJECT_ROOT/lib/categories.sh"
+source "$PROJECT_ROOT/lib/filters.sh"
+source "$PROJECT_ROOT/lib/preview.sh"
+source "$PROJECT_ROOT/lib/actions.sh"
+source "$PROJECT_ROOT/lib/ui.sh"
+
+# ─── CLI ───
+case "${1:-}" in
+  --preview)         preview_generate "$2" ;;
+  --run)             action_run "$2" "$3" ;;
+  --fav)             action_toggle_fav "$2" ;;
+  --list)            ui_build_list "${2:-}" ;;
+  --open)            action_open_info "$2" ;;
+  --refresh)         db_refresh ;;
+  --stats)           db_stats ;;
+  --select-cmd)      action_select_cmd "$2" ;;
+  --select-profile)  ui_profile_selector ;;
+  --profile)
+    if [[ -n "${2:-}" ]]; then
+      bao_switch_profile "$2"
+    else
+      echo "Usage: blackarch-obsidian --profile <name>"
+      echo ""
+      echo "Available profiles:"
+      bao_list_profiles
+    fi
+    ;;
+  --profiles)        bao_list_profiles ;;
+  --new-profile)
+    if [[ -n "${2:-}" ]]; then
+      bao_create_profile "$2"
+      bao_switch_profile "$2"
+    else
+      read -rp "Enter new profile name: " name
+      [[ -n "$name" ]] && { bao_create_profile "$name"; bao_switch_profile "$name"; }
+    fi
+    ;;
+  *)                 ui_main_menu ;;
+esac

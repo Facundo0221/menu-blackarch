@@ -1,0 +1,9 @@
+# Bug Bounty Profile — Comandos guardados
+# Stealthy, scope-aware, documentation-heavy
+
+nmap -sV --top-ports 1000 -T2 --reason target
+subfinder -d target.com -all
+amass enum -d target.com
+nuclei -u https://target.com -t ~/nuclei-templates/
+httpx -l subs.txt -title -tech-detect -status-code
+gau --subs target.com | gf xss | dalfox pipe

@@ -1,0 +1,9 @@
+# CTF Profile — Comandos guardados
+# Optimizados para speed y CTFs (no stealth)
+
+nmap -sV -sC -T4 target
+nmap -p- --min-rate 10000 -oN ports target
+gobuster dir -u http://target -w /usr/share/wordlists/dirb/common.txt -t 50
+sqlmap -u "http://target/page.php?id=1" --batch --dump
+python3 -m http.server 8000
+nc -lvnp 4444

