@@ -566,8 +566,6 @@ pport for other terminals (alacritty, wezterm)
 - **[BlackArch](https://blackarch.org/)** — The penetration testing distribution
 
 ---
-```
----
 
 ## 📑 Table of Contents
 
@@ -609,11 +607,10 @@ pport for other terminals (alacritty, wezterm)
 
 ---
 
-## 📦 Installation
-
 ### Prerequisites
 
 ```bash
 sudo pacman -S kitty fzf wl-clipboard
 # Optional: for desktop notifications
 sudo pacman -S libnotify
+```
